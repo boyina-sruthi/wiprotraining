@@ -1,0 +1,43 @@
+<div class="container">
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>File Operations App</mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content>
+      <div class="welcome">Welcome</div>
+
+      <div class="actions">
+        <button mat-raised-button color="primary" (click)="writeFile()">Write</button>
+        <button mat-raised-button color="accent" (click)="readFile()">Read</button>
+        <button mat-raised-button color="warn" (click)="deleteFile()">Delete</button>
+        
+        <mat-form-field>
+          <input matInput placeholder="New file name" [(ngModel)]="newFileName">
+        </mat-form-field>
+      </div>
+      <div class="file-debug">
+        Debug: {{ files | json }} | Selected: {{ selectedFile }}
+      </div>
+
+      <div>
+        <mat-form-field>
+            <mat-label>Select a file</mat-label>
+            <mat-select [(ngModel)]="selectedFile">
+             <mat-option *ngFor="let file of files" [value]="file">
+             {{ file }}
+            </mat-option>
+            </mat-select>
+        </mat-form-field>
+      </div>
+
+      <div>
+        <mat-form-field class="full-width">
+          <textarea matInput placeholder="File content" [(ngModel)]="fileContent" rows="10"></textarea>
+        </mat-form-field>
+      </div>
+
+      <div class="status">Status: {{status}}</div>
+    </mat-card-content>
+  </mat-card>
+</div>

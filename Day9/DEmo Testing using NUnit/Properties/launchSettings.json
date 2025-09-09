@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DEmo Testing using NUnit": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

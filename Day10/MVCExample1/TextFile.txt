@@ -1,0 +1,5 @@
+﻿in typesript we can declare variables in 3 different forms
+var, let,const.
+var num;
+let num1:any;
+const num2=0;

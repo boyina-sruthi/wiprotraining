@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>Use this page to detail your site's privacy policy.</p>
+@if (!string.IsNullOrEmpty(ViewBag.SessionMessage as string))
+{
+    <div class="alert alert-info">
+        @ViewBag.SessionMessage
+    </div>
+}
+else
+{
+    <div class="text-muted">No session message available.</div>
+}

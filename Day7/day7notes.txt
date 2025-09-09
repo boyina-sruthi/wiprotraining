@@ -1,0 +1,440 @@
+//Syntax   AccessSpecifier delegate void delegate_name(paramater_list)
+
+
+class ABC {
+
+   public static void  Invoice()
+    { 
+    // definition
+    }
+     //Single Cast Delegate
+    public static void Print1(int a, int b) { }
+   
+    public delegate void MyShow(); //  this delegate will point to a method
+    public delegate void Printing();
+    public delegate void Admin(); // Declaring a delegate
+
+    static void Main(String[] args)
+    {
+
+        MyShow my = new MyShow(Show);
+        Printing my1 = new Printing(Print);
+        Admin a = new Admin(Invoice);// Calling a Delegate
+    }
+
+    //Static method for delegate
+    public static void Show()
+    {
+        Console.WriteLine("Show method called using Delegate");
+
+    }
+
+    //Static method for delegate
+    public static void Print() {
+        Console.WriteLine("Print method called using Delegate"); 
+    
+    }
+
+
+}  
+
+program 2
+// See https://aka.ms/new-console-template for more information
+using System.Runtime.ExceptionServices;
+using static ABC;
+
+
+//Delegate - It is type safe that hold a reference to a method 
+// DelegateName my1 = new DelegateName(Print);
+
+//Admin delegate Is responsible generating a invoice;
+
+//Admin a = new Admin(Invoice);
+//A delegate also allows methods to be passed as a parameters and invoked dynamically(at runtime)
+//It is used to implement event handling
+
+
+//Syntax   AccessSpecifier delegate void delegate_name(paramater_list)
+
+
+class ABC {
+
+    // Delegate Declaration for add operations and Print 
+    // parameterized Delegates responsible for method invocation at runtime
+    public delegate int Operations(int a, int b);
+
+    public delegate void PrintDelegate(int result);
+
+    public static void Main(string[] args) {
+
+        //Assign Methods to delegates
+        //Member functions are encapsulated using delegate
+        Operations Add = AddNumbers;
+        Operations Subtract = SubtractNumbers;
+        /*int a ;
+        // a =30;
+        ABC a1 = new ABC();
+        AddDelegate ad = AddNumbers;*/
+
+        PrintDelegate print = PrintResult;
+
+        // calling/using delegate
+       int result1 = Add(10, 30);
+        int result2 = Subtract(10, 30);
+        Console.WriteLine("Enter your choice 1. for Addition and 2. for subtraction");
+        int choice = int.Parse(Console.ReadLine());
+
+
+        switch (choice)
+        {
+            case 1:
+                print(result1);
+                break;
+            case 2:
+                print(result2);
+                break;
+        }
+    
+    }
+
+
+   private static int AddNumbers(int x , int y)
+    { return x + y; }
+
+    private static int SubtractNumbers(int x, int y)
+    { return x - y; }
+
+    private static void PrintResult(int result)
+    { 
+        Console.WriteLine("The result is :" + result);
+    }
+}
+
+
+
+// create a delegate for a admin who is responsible for calculating the invoice(int tutionfess , int transportfees)
+//and one more delegate which will print the invoice
+
+
+
+
+// See https://aka.ms/new-console-template for more information
+using System.Runtime.ExceptionServices;
+
+
+
+//Delegate - It is type safe that hold a reference to a method 
+// DelegateName my1 = new DelegateName(Print);
+
+//Admin delegate Is responsible generating a invoice;
+
+//Admin a = new Admin(Invoice);
+//A delegate also allows methods to be passed as a parameters and invoked dynamically(at runtime)
+//It is used to implement event handling
+
+
+//Syntax   AccessSpecifier delegate void delegate_name(paramater_list)
+
+
+class MultiCastDelegate
+{
+
+    // Delegate Declaration for add operations and Print 
+    // parameterized Delegates responsible for method invocation at runtime
+    public delegate int Operations(int a, int b);
+
+    public delegate void PrintDelegate(int result);
+
+    public static void Main(string[] args)
+    {
+
+        //Assign Methods to delegates
+        //Member functions are encapsulated using delegate
+        Operations Add = AddNumbers;
+        Operations Subtract = SubtractNumbers;
+
+
+
+        /*int a ;
+        // a =30;
+        ABC a1 = new ABC();
+        AddDelegate ad = AddNumbers;*/
+
+
+        // calling/using delegate
+        int sumResult = Add(10, 30);
+        int diffResult = Subtract(10, 30);
+
+        //Multi cast Delegate
+        PrintDelegate print = PrintResult; // adding first page as printResult method
+        print += PrintResultCalci; // adding second page as printresultcalci method
+
+        Console.WriteLine("Sum of two numbers :");
+        print(sumResult);
+        Console.WriteLine("Difference of two numbers :");
+        print(diffResult);
+       // Console.WriteLine("Enter your choice 1. for Addition and 2. for subtraction");
+      //  int choice = int.Parse(Console.ReadLine());
+
+        
+       
+
+    }
+
+
+    private static int AddNumbers(int x, int y)
+    { return x + y; }
+
+    private static int SubtractNumbers(int x, int y)
+    { return x - y; }
+
+    private static void PrintResult(int result)
+    {
+        Console.WriteLine("The result of addition is :" + result);
+    }
+
+    private static void PrintResultCalci(int result)
+    {
+        result = result * 10;
+        Console.WriteLine("after applying bonus :" + result);
+    }
+}
+
+
+
+// create a delegate for a admin who is responsible for calculating the invoice(int tutionfess , int transportfees)
+//and one more delegate which will print the invoice
+
+// now create two print methods one for printing (Page1 )the actual invoice and second print method (page 2) for deduction of 100% from tution fees
+
+
+
+Extension Method
+
+
+
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Runtime.CompilerServices;
+using System.Text;
+using System.Threading.Tasks;
+using ConsoleApp2;
+//Extension Method - which allows us to add new methods into a class without editing the source code of 
+//the class ;
+
+/* For eg: if a class has some methods and in future if developers wants to add some more methods but 
+ they do not permission of accessing the class*/
+namespace ConsoleApp2
+{
+   public sealed class OldService
+    {
+
+        public int x = 300;
+        public void Test1()
+        {
+            Console.WriteLine("Test 1 method created :");
+        }
+        public void Test2()
+        {
+            Console.WriteLine("Test 2 method created :");
+        } 
+    }
+}
+
+//NotificationService ns = Email;
+//ns += sms;
+//GovtScheme GS = KisanPatra;
+//GS += LIC;
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using ConsoleApp2;
+
+
+public static class NewService
+{
+    static int x1 = 200;
+    public static void Test4(this OldService ser)
+    {
+        Console.WriteLine("New extension Method :");
+    }
+
+    public static void Test5(this OldService ser1, int x,int y)
+    {
+        int result = x + y;
+        Console.WriteLine(result);
+        Console.WriteLine(ser1.x);
+    }
+
+    public static bool IsPalindrome(this string s)
+    {
+
+       var rev = new string(s.Reverse().ToArray());
+
+        return s.Equals(rev, StringComparison.OrdinalIgnoreCase);
+    }
+    public static void Main()
+    {
+        OldService sobj = new OldService();
+        sobj.Test1();
+        sobj.Test2();
+        sobj.Test4();
+        sobj.Test5(600,700);
+        string s = "Madam";
+        Console.WriteLine( s.IsPalindrome());
+    }
+}
+
+
+
+new features
+STACK & HEAP EXAMPLE
+    // Stack - fast , small and limited  stores : value types ,method call info ,
+    // a reference variable pointing to an object
+
+    // Heap  : Larger , slower  , stores an actual objects of reference types  --Managed by GC
+    //internal class NewPrograms
+    //{
+        //public static void Main()
+        //{
+        //    int a = 5;
+        //    int b = a;
+        //    b = 60;
+
+            
+         //   Console.WriteLine(a);
+         //   Console.WriteLine(b);
+        
+        //}
+    
+   // }
+
+//class Student
+    //{
+    //public string Name;
+
+
+    //    public static void Main()
+    //    {
+    //        Student s1 = new Student();
+    //        s1.Name = "Niti";
+
+    //        Student s2 = s1; // Copy reference 
+
+    //        s2.Name = "Preeti";
+
+    //        Console.WriteLine(s2.Name);
+    //        Console.WriteLine(s1.Name);
+
+    //    }
+    
+    
+    
+    
+    // 
+    
+    
+    -------------------------------------------------------------------------
+    
+        //Tuples & Deconstruction
+
+        // : a tuple is a light weight data container but on the other side it
+        // also unpacks(deconstruct) into variables
+
+    class Abc
+    {
+        //(int min , int max) -- Return type : Tuple with named fields  ---
+        // GetMinMax   // Method name
+        //(int[] arr)   // Input parameter : array of integers
+
+
+        public static (int min, int max) GetMinMax(int[] arr)
+            {
+
+            //Min() and Max() are LINQ methods which comes under using System.LINQ 
+            return (arr.Min(), arr.Max());
+        
+        }
+        
+        
+        }
+
+    class ProgramExample
+    {
+        static void Main(string[] args) {
+            //deconstruction back to tuple
+            var (min, max) =  Abc.GetMinMax(new[] { 4, 5, 6, 1 });
+            Console.WriteLine("Min"+ min + "Max" +  max);
+        }
+    }
+
+
+
+ // Indexers -- It allows instances of a class to be indexed just like an array
+
+ class Employee
+ {
+     public int id { get; set; }
+     public string name { get; set; }
+     Employee(int id, string name)
+     {
+         this.id = id;
+         this.name = name;
+     }
+
+
+     // modifier type  this[int index or string name]
+     // Indexer for a Employee class to work as an array while fetching the values 
+     public Object this[int index]
+     {
+         get
+         {
+
+             if (index == 0)
+                 return id;
+
+             else if (index == 1)
+                 return name;
+             else
+                 return null;
+         }
+         set
+         {
+
+             if (index == 0)
+                 id = Convert.ToInt32(value);
+
+             else if (index == 1)
+                 name = value.ToString();
+
+         }
+
+
+
+
+     }
+
+     class MainProgram
+     {
+         public static void Main()
+         {
+             Employee e = new Employee(101, "Niti");
+             Console.WriteLine(e[1]);
+
+
+               // Console.WriteLine("Enter your age");
+                if (int.TryParse("12" , out int value))
+                    Console.WriteLine("Value is " + value);
+
+                //At the time of taking input in front end itself you can cofirm the value 
+             //   Console.WriteLine("Even after converting the value is in string format"); 
+
+         }
+     }
+
+ }

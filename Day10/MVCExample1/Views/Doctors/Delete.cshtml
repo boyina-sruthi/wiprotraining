@@ -1,0 +1,15 @@
+﻿@model MVCExample1.Models.Doctor
+
+<form action="Delete" method="post">
+    <div>
+        @Html.HiddenFor(e => e.Id)
+        <label>@Html.DisplayNameFor(e => e.Name)</label>
+        @Html.DisplayFor(e => e.Name)
+    </div>
+    <div>
+        <label>@Html.DisplayNameFor(e => e.Qualification)</label>
+        <p>@Html.DisplayFor(e => e.Qualification)</p>
+    </div>
+    <div><p>Are yoy sure? The data will be deleted</p></div>
+    <div><input type="submit" class="btn btn-danger" /></div>
+</form>

@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\DEmo Testing using NUnit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB64CCEB-A140-4762-B517-1DFFCD741F1F}|..\\MathLibrary.Tests\\MathLibrary.Tests.csproj|c:\\users\\boyin\\documents\\wiprotraining\\day9\\mathlibrary.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0055C5-FAA9-46B4-8F34-3073FD706C65}|DEmo Testing using NUnit.csproj|c:\\users\\boyin\\documents\\wiprotraining\\day9\\demo testing using nunit\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0055C5-FAA9-46B4-8F34-3073FD706C65}|DEmo Testing using NUnit.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0055C5-FAA9-46B4-8F34-3073FD706C65}|DEmo Testing using NUnit.csproj|c:\\users\\boyin\\documents\\wiprotraining\\day9\\demo testing using nunit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0055C5-FAA9-46B4-8F34-3073FD706C65}|DEmo Testing using NUnit.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\DEmo Testing using NUnit\\Calculator.cs",
+              "RelativeDocumentMoniker": "Calculator.cs",
+              "ToolTip": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\DEmo Testing using NUnit\\Calculator.cs",
+              "RelativeToolTip": "Calculator.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T04:24:16.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\MathLibrary.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\MathLibrary.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\MathLibrary.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "..\\MathLibrary.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T04:41:23.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\DEmo Testing using NUnit\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\DEmo Testing using NUnit\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T04:09:20.206Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

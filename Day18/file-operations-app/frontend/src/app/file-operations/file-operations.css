@@ -1,0 +1,70 @@
+.container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.welcome {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.status {
+  margin-top: 15px;
+  font-style: italic;
+  color: #666;
+}
+mat-select {
+  min-width: 200px;
+}
+.file-debug {
+  color: red;
+  margin-top: 20px;
+}
+/* For all buttons */
+.actions button {
+  margin: 0 8px; /* Spacing between buttons */
+  font-weight: bold;
+}
+
+/* Write button - Green */
+.write-btn {
+  background-color: #4CAF50 !important; /* Green */
+  color: white !important;
+}
+
+.write-btn:hover {
+  background-color: #45a049 !important;
+}
+
+/* Read button - Blue */
+.read-btn {
+  background-color: #2196F3 !important; /* Blue */
+  color: white !important;
+}
+
+.read-btn:hover {
+  background-color: #0b7dda !important;
+}
+
+/* Delete button - Red */
+.delete-btn {
+  background-color: #f44336 !important; /* Red */
+  color: white !important;
+}
+
+.delete-btn:hover {
+  background-color: #da190b !important;
+}

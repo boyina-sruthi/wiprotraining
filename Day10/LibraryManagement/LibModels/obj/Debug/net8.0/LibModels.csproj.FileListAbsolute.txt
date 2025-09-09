@@ -1,0 +1,11 @@
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\obj\Debug\net8.0\LibModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\obj\Debug\net8.0\LibModels.AssemblyInfoInputs.cache
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\obj\Debug\net8.0\LibModels.AssemblyInfo.cs
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\obj\Debug\net8.0\LibModels.csproj.CoreCompileInputs.cache
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\bin\Debug\net8.0\LibModels.deps.json
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\bin\Debug\net8.0\LibModels.dll
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\bin\Debug\net8.0\LibModels.pdb
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\obj\Debug\net8.0\LibModels.dll
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\obj\Debug\net8.0\refint\LibModels.dll
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\obj\Debug\net8.0\LibModels.pdb
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibModels\obj\Debug\net8.0\ref\LibModels.dll

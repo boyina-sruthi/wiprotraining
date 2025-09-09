@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\Demo_Calculator_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7B717C-9440-4A3D-BF76-F11DAF61952E}|..\\Demo_Calculator_App.Test\\Demo_Calculator_App.Test.csproj|c:\\users\\boyin\\documents\\wiprotraining\\day9\\demo_calculator_app.test\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECEE1837-A630-4568-A035-4AC52FA3475B}|Demo_Calculator_App.csproj|c:\\users\\boyin\\documents\\wiprotraining\\day9\\demo_calculator_app\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECEE1837-A630-4568-A035-4AC52FA3475B}|Demo_Calculator_App.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECEE1837-A630-4568-A035-4AC52FA3475B}|Demo_Calculator_App.csproj|c:\\users\\boyin\\documents\\wiprotraining\\day9\\demo_calculator_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECEE1837-A630-4568-A035-4AC52FA3475B}|Demo_Calculator_App.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\Demo_Calculator_App\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\Demo_Calculator_App\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:47:27.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\Demo_Calculator_App.Test\\Test1.cs",
+              "RelativeDocumentMoniker": "..\\Demo_Calculator_App.Test\\Test1.cs",
+              "ToolTip": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\Demo_Calculator_App.Test\\Test1.cs",
+              "RelativeToolTip": "..\\Demo_Calculator_App.Test\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:40:23.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\Demo_Calculator_App\\Calculator.cs",
+              "RelativeDocumentMoniker": "Calculator.cs",
+              "ToolTip": "C:\\Users\\boyin\\Documents\\wiprotraining\\Day9\\Demo_Calculator_App\\Calculator.cs",
+              "RelativeToolTip": "Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:38:57.067Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

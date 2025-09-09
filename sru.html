@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Hobbies</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script>
+      var myhobbies = [
+        { name: "chess", fav: false },
+        { name: "reading", fav: false },
+        { name: "coding", fav: false },
+        { name: "gaming", fav: false }
+      ];
+
+      function listHobbies() {
+        var hobbyList = document.getElementById("home");
+        hobbyList.innerHTML = "<ul class='list-group'>";
+        myhobbies.forEach(function (hobby, index) {
+          hobbyList.innerHTML += 
+            `<li class='list-group-item d-flex justify-content-between align-items-center'>
+              <span>${hobby.name} ${hobby.fav ? "(Favourite)" : ""}</span>
+              <div>
+                <button class='btn btn-sm btn-outline-primary me-2' onclick='toggleFav(${index})'>Fav</button>
+                <button class='btn btn-sm btn-outline-danger' onclick='deleteHobby(${index})'>Delete</button>
+              </div>
+            </li>`;
+        });
+        hobbyList.innerHTML += "</ul>";
+      }
+
+      function toggleFav(index) {
+        myhobbies[index].fav = !myhobbies[index].fav;
+        listHobbies();
+        listFavourites();
+      }
+
+      function deleteHobby(index) {
+        if (confirm(`Delete hobby "${myhobbies[index].name}"?`)) {
+          myhobbies.splice(index, 1);
+          listHobbies();
+          listFavourites();
+        }
+      }
+
+      function addHobby() {
+        var newHobby = document.getElementById("newHobby").value.trim();
+        if (newHobby) {
+          myhobbies.unshift({ name: newHobby, fav: false });
+          document.getElementById("newHobby").value = "";
+          listHobbies();
+          listFavourites();
+        }
+      }
+
+      function listFavourites() {
+        var favList = document.getElementById("fav");
+        var favs = myhobbies.filter(h => h.fav);
+        favList.innerHTML = "<ul class='list-group'>";
+        favs.forEach(function (hobby, index) {
+          favList.innerHTML += 
+            `<li class='list-group-item d-flex justify-content-between align-items-center'>
+              ${hobby.name}
+              <button class='btn btn-sm btn-outline-danger' onclick='deleteFav("${hobby.name}")'>Delete Fav</button>
+            </li>`;
+        });
+        favList.innerHTML += "</ul>";
+      }
+
+      function deleteFav(hobbyName) {
+        var hobby = myhobbies.find(h => h.name === hobbyName && h.fav);
+        if (hobby) {
+          hobby.fav = false;
+          listFavourites();
+          listHobbies();
+        }
+      }
+
+      window.onload = function () {
+        listHobbies();
+        listFavourites();
+      };
+    </script>
+</head>
+<body>
+    <div class="container mt-4">
+        <h3>My hobbies</h3>
+
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" type="button" role="tab">My hobbies</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="add-tab" data-bs-toggle="tab" data-bs-target="#add" type="button" role="tab">Add new hobbies</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="fav-tab" data-bs-toggle="tab" data-bs-target="#fav" type="button" role="tab">My favourite</button>
+            </li>
+        </ul>
+
+        <div class="tab-content mt-3" id="myTabContent">
+            <div class="tab-pane fade show active" id="home" role="tabpanel">
+                <!-- Hobbies list will load here -->
+            </div>
+            <div class="tab-pane fade" id="add" role="tabpanel">
+                <div class="input-group mt-3">
+                    <input type="text" id="newHobby" class="form-control" placeholder="Enter new hobby">
+                    <button class="btn btn-success" onclick="addHobby()">Add</button>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="fav" role="tabpanel">
+                <!-- Favourites list will load here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

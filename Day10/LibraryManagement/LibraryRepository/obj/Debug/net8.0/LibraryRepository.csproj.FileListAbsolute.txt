@@ -1,0 +1,15 @@
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\LibraryRepository.csproj.AssemblyReference.cache
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\LibraryRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\LibraryRepository.AssemblyInfoInputs.cache
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\LibraryRepository.AssemblyInfo.cs
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\LibraryRepository.csproj.CoreCompileInputs.cache
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\bin\Debug\net8.0\LibraryRepository.deps.json
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\bin\Debug\net8.0\LibraryRepository.dll
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\bin\Debug\net8.0\LibraryRepository.pdb
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\bin\Debug\net8.0\LibModels.dll
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\bin\Debug\net8.0\LibModels.pdb
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\LibraryR.AD03A99E.Up2Date
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\LibraryRepository.dll
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\refint\LibraryRepository.dll
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\LibraryRepository.pdb
+C:\Users\boyin\Documents\wiprotraining\Day10\LibraryManagement\LibraryRepository\obj\Debug\net8.0\ref\LibraryRepository.dll

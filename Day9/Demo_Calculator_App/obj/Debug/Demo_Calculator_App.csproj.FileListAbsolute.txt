@@ -1,0 +1,8 @@
+C:\Users\boyin\Documents\wiprotraining\Day9\Demo_Calculator_App\bin\Debug\Demo_Calculator_App.exe.config
+C:\Users\boyin\Documents\wiprotraining\Day9\Demo_Calculator_App\bin\Debug\Demo_Calculator_App.exe
+C:\Users\boyin\Documents\wiprotraining\Day9\Demo_Calculator_App\bin\Debug\Demo_Calculator_App.pdb
+C:\Users\boyin\Documents\wiprotraining\Day9\Demo_Calculator_App\obj\Debug\Demo_Calculator_App.csproj.AssemblyReference.cache
+C:\Users\boyin\Documents\wiprotraining\Day9\Demo_Calculator_App\obj\Debug\Demo_Calculator_App.csproj.CoreCompileInputs.cache
+C:\Users\boyin\Documents\wiprotraining\Day9\Demo_Calculator_App\obj\Debug\Demo_Calculator_App.exe
+C:\Users\boyin\Documents\wiprotraining\Day9\Demo_Calculator_App\obj\Debug\Demo_Calculator_App.pdb
+C:\Users\boyin\Documents\wiprotraining\Day9\Demo_Calculator_App\obj\Debug\Demo_Calculator_App.exe.config

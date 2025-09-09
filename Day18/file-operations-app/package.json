@@ -1,0 +1,11 @@
+{
+  "name": "file-operations-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"cd backend && node server.js\" \"cd frontend && ng serve\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "zone.js": "^0.15.1"
+  }
+}
